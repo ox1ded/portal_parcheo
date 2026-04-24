@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p _backups/backup___TRACKED_VAR__/ui)",
+      "Bash(cp ui/kb_copy_panel.py _backups/backup___TRACKED_VAR__/ui/)",
+      "Bash(cp ui/jobs_viewer_dialog.py _backups/backup___TRACKED_VAR__/ui/)",
+      "Bash(cp ui/kb_batch_dialog.py _backups/backup___TRACKED_VAR__/ui/)",
+      "Bash(cp ui/server_list_dialog.py _backups/backup___TRACKED_VAR__/ui/)",
+      "Bash(chmod u+w ui/jobs_viewer_dialog.py ui/kb_copy_panel.py ui/kb_batch_dialog.py ui/server_list_dialog.py ui/validation_panel.py ui/job_scheduler_dialog.py)",
+      "PowerShell(icacls \"c:\\\\portal_parcheo\\\\ui\\\\jobs_viewer_dialog.py\")",
+      "PowerShell(icacls \"c:\\\\portal_parcheo\\\\ui\")"
+    ]
+  }
+}
